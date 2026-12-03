@@ -2,8 +2,6 @@
 
 An interactive-style sales overview of 250 Zara products, built with Power BI Desktop as part of the **Codveda Data Analytics Internship (Level 3, Task 2)**.
 
-![Dashboard preview](screenshots/dashboard.png)
-
 ## Objective
 Give a quick, one-page view of how Zara products perform: how many units were sold, how much revenue they generated, and which product types, sections and store positions drive the results.
 
@@ -67,6 +65,6 @@ Power BI Desktop, Power Query, DAX.
 
 ## Author
 **Ziad ElSayed** | Business Information Systems graduate | Data Analysis & BI
-LinkedIn: <add your LinkedIn profile link>
+LinkedIn: [www.linkedin.com/in/ziad-khalil-dev]
 
 #CodvedaJourney #CodvedaExperience #FutureWithCodveda #CodvedaProjects
