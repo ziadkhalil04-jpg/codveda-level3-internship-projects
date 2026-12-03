@@ -25,7 +25,6 @@ Data quality: no missing values, no duplicate rows. `brand`, `currency` and `Pro
 ## Task 1: Predictive Modeling (Classification)
 **Question:** can we predict whether a product is a *High Seller* (Sales Volume above the median) before it is sold?
 
-**Notebook:** [`task1_classification/level3_task1_classification.ipynb`](task1_classification/level3_task1_classification.ipynb)
 
 ### Approach
 1. Created the target `high_sales` (balanced 50/50 classes).
@@ -45,7 +44,6 @@ Data quality: no missing values, no duplicate rows. `brand`, `currency` and `Pro
 | Decision Tree | After tuning | 0.42 | 0.46 | 0.84 | 0.59 |
 | Random Forest | Before / after tuning | 0.42 | 0.42 | 0.40 | 0.41 |
 
-![Model comparison](task1_classification/images/02_model_comparison.png)
 
 ### Key finding
 No model beats the 50% baseline. The available features (position, promotion, season, price, product type) **do not explain** whether a product sells above the median. For example, average sales with promotion are 1,824 units versus 1,821 without. The tuned Decision Tree's high recall comes from predicting "High" for most products, not from real predictive power. With only 250 products, small differences on a 50-row test set are noise.
@@ -55,9 +53,6 @@ No model beats the 50% baseline. The available features (position, promotion, se
 ---
 
 ## Task 2: Power BI Dashboard
-**File:** [`task2_powerbi/Zara_Sales_Dashboard.pbix`](task2_powerbi/Zara_Sales_Dashboard.pbix) (open with Power BI Desktop)
-
-![Dashboard](task2_powerbi/screenshots/dashboard.png)
 
 ### What was built
 - Imported and cleaned the data in Power Query, and created a calculated column `Revenue = price x Sales Volume`.
@@ -100,6 +95,6 @@ For the dashboard, open the `.pbix` file in Power BI Desktop.
 
 ## Author
 **Ziad ElSayed** | Business Information Systems graduate | Data Analysis & BI
-LinkedIn: <add your LinkedIn profile link>
+LinkedIn:[www.linkedin.com/in/ziad-khalil-dev]
 
 #CodvedaJourney #CodvedaExperience #FutureWithCodveda #CodvedaProjects
