@@ -1,0 +1,8 @@
+Model,Stage,Accuracy,Precision,Recall,F1,"CV Accuracy (train, 5-fold)",Best CV F1
+Dummy (majority class),Before tuning,0.5,0.0,0.0,0.0,0.5,
+Logistic Regression,Before tuning,0.5,0.5,0.68,0.5763,0.475,
+Decision Tree,Before tuning,0.5,0.5,0.48,0.4898,0.46,
+Random Forest,Before tuning,0.42,0.4167,0.4,0.4082,0.49,
+Logistic Regression,After tuning,0.5,0.5,0.68,0.5763,,0.4915
+Decision Tree,After tuning,0.42,0.4565,0.84,0.5915,,0.5692
+Random Forest,After tuning,0.42,0.4167,0.4,0.4082,,0.4968
